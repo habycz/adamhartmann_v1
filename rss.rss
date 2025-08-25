@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+    <rss version="2.0" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/"
+      xmlns:atom="http://www.w3.org/2005/Atom">
+      <channel>
+        <title>Aayush Bharti</title>
+        <link>https://aayushbharti.in</link>
+        <description>Full-Stack Developer, Freelancer, Content Creator, and Lifelong Learner. Passionate about building products and web apps that deliver exceptional user experiences.</description>
+        <language>en</language>
+        <lastBuildDate>Mon, 25 Aug 2025 18:58:30 GMT</lastBuildDate>
+        <atom:link href="https://aayushbharti.in/rss" rel="self" type="application/rss+xml" />
+        <generator>Next.js RSS Generator</generator>
+        <image>
+          <url>https://aayushbharti.in/aayush-bharti-og.jpg</url>
+          <title>Aayush Bharti</title>
+          <link>https://aayushbharti.in</link>
+        </image>
+        <item>
+          <title>My 2025 Stack as a Frontend Developer</title>
+          <link>https://aayushbharti.in/blog/tech-stack-2025-as-a-frontend-dev</link>
+          <guid isPermaLink="true">https://aayushbharti.in/blog/tech-stack-2025-as-a-frontend-dev</guid>
+          <pubDate>Wed, 19 Mar 2025 00:00:00 GMT</pubDate>
+          <description><![CDATA[As a Frontend Developer in 2025, I've fine-tuned my development environment with a set of powerful tools that enhance productivity, efficiency, and customization. Let me walk you through my stack and how these tools help me build better, faster, and more maintainable projects!]]></description>
+          <author>hi@aayushbharti.in (Aayush Bharti)</author>
+          <category>frontend</category>
+          <category>tools</category>
+          <category>productivity</category>
+        </item>
+        <item>
+          <title>How to Build a Blog with Next.js and MDX</title>
+          <link>https://aayushbharti.in/blog/how-to-build-a-blog-with-nextjs-and-mdx</link>
+          <guid isPermaLink="true">https://aayushbharti.in/blog/how-to-build-a-blog-with-nextjs-and-mdx</guid>
+          <pubDate>Wed, 12 Mar 2025 00:00:00 GMT</pubDate>
+          <description><![CDATA[Build a blazing fast markdown blog using Next.js and MDX with this complete walkthrough.]]></description>
+          <author>hi@aayushbharti.in (Aayush Bharti)</author>
+          <category>typescript</category>
+          <category>nextjs</category>
+          <category>mdx</category>
+        </item>
+        <item>
+          <title>Learning Programming – Easy to Start, Hard to Master</title>
+          <link>https://aayushbharti.in/blog/learning-programming</link>
+          <guid isPermaLink="true">https://aayushbharti.in/blog/learning-programming</guid>
+          <pubDate>Thu, 05 Dec 2024 00:00:00 GMT</pubDate>
+          <description><![CDATA[Programming is more accessible than ever, yet mastering it takes time, persistence, and clarity. Let's bust some myths, and cover what I wish I knew when I started. 💼]]></description>
+          <author>hi@aayushbharti.in (Aayush Bharti)</author>
+          <category>developer mindset</category>
+          <category>code review</category>
+          <category>programming</category>
+          <category>productivity</category>
+        </item>
+      </channel>
+    </rss>
